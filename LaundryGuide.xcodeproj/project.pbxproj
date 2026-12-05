@@ -7,9 +7,18 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		26210DBED942D6A57DBD8D95 /* CareIcon.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE711811C4C60B2BF9CDF33C /* CareIcon.swift */; };
+		320E0756E972473C9E9C2F63 /* GridView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0EEF024EA95896B696D9FDA9 /* GridView.swift */; };
+		33D17415063CFB77894E514D /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B58B5E7967EFCDE1E18F85E0 /* ContentView.swift */; };
 		3A12BB53EAB1BBD4428D4D43 /* LaundryGuideUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2EF10E264030D1D1BB240D0B /* LaundryGuideUITests.swift */; };
 		66816AACD57F921D4AB5636B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2BFC1DF1C5D5FC3D7DA2DBFB /* Assets.xcassets */; };
+		908CD9877530BFC2FD6F14EE /* GuideView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7974637386746DCBFB4210BB /* GuideView.swift */; };
+		998182DB1123C0EABD0FD122 /* CareSymbol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C8987CCBA8DF8645EE2A125 /* CareSymbol.swift */; };
+		9D797085F9A77F1504126622 /* QuizView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81A017EDA065727128D26235 /* QuizView.swift */; };
+		9DB5A4DBD53630C767187B9E /* demo.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 632FE86DE0E83CBE88A28FCF /* demo.mp4 */; };
 		A3A2E2A6FD31AB3CF10EC950 /* LaundryGuideApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23ED474216400ED892EE6F88 /* LaundryGuideApp.swift */; };
+		AFDC57E5345FD5DBBDE03661 /* SymbolDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E793C26BAD4DBD6CB1CF1556 /* SymbolDetailView.swift */; };
+		BCBEDBEBE0F3577759F620C3 /* LearnView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12D54174358C4319486EC5E7 /* LearnView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -23,11 +32,20 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		0EEF024EA95896B696D9FDA9 /* GridView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GridView.swift; sourceTree = "<group>"; };
+		12D54174358C4319486EC5E7 /* LearnView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LearnView.swift; sourceTree = "<group>"; };
 		23ED474216400ED892EE6F88 /* LaundryGuideApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaundryGuideApp.swift; sourceTree = "<group>"; };
 		2BFC1DF1C5D5FC3D7DA2DBFB /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		2C8987CCBA8DF8645EE2A125 /* CareSymbol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CareSymbol.swift; sourceTree = "<group>"; };
 		2EF10E264030D1D1BB240D0B /* LaundryGuideUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaundryGuideUITests.swift; sourceTree = "<group>"; };
+		632FE86DE0E83CBE88A28FCF /* demo.mp4 */ = {isa = PBXFileReference; path = demo.mp4; sourceTree = "<group>"; };
 		64B29BBD2517F71DC95ADC88 /* LaundryGuide.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = LaundryGuide.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7974637386746DCBFB4210BB /* GuideView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuideView.swift; sourceTree = "<group>"; };
+		81A017EDA065727128D26235 /* QuizView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizView.swift; sourceTree = "<group>"; };
+		B58B5E7967EFCDE1E18F85E0 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		BE711811C4C60B2BF9CDF33C /* CareIcon.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CareIcon.swift; sourceTree = "<group>"; };
 		DD0F17BFC3638664181F4668 /* LaundryGuideUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = LaundryGuideUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E793C26BAD4DBD6CB1CF1556 /* SymbolDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SymbolDetailView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXGroup section */
@@ -48,6 +66,20 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		61464EF7CBCC85CDB216FB39 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				BE711811C4C60B2BF9CDF33C /* CareIcon.swift */,
+				B58B5E7967EFCDE1E18F85E0 /* ContentView.swift */,
+				0EEF024EA95896B696D9FDA9 /* GridView.swift */,
+				7974637386746DCBFB4210BB /* GuideView.swift */,
+				12D54174358C4319486EC5E7 /* LearnView.swift */,
+				81A017EDA065727128D26235 /* QuizView.swift */,
+				E793C26BAD4DBD6CB1CF1556 /* SymbolDetailView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
 		6D452E0A9F813727E9EDC92C = {
 			isa = PBXGroup;
 			children = (
@@ -62,6 +94,7 @@
 			isa = PBXGroup;
 			children = (
 				2BFC1DF1C5D5FC3D7DA2DBFB /* Assets.xcassets */,
+				632FE86DE0E83CBE88A28FCF /* demo.mp4 */,
 			);
 			path = Resources;
 			sourceTree = "<group>";
@@ -70,8 +103,18 @@
 			isa = PBXGroup;
 			children = (
 				23ED474216400ED892EE6F88 /* LaundryGuideApp.swift */,
+				FF38443B28A18BC615F5CBA1 /* Models */,
+				61464EF7CBCC85CDB216FB39 /* Views */,
 			);
 			path = Sources;
+			sourceTree = "<group>";
+		};
+		FF38443B28A18BC615F5CBA1 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				2C8987CCBA8DF8645EE2A125 /* CareSymbol.swift */,
+			);
+			path = Models;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -153,6 +196,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				66816AACD57F921D4AB5636B /* Assets.xcassets in Resources */,
+				9DB5A4DBD53630C767187B9E /* demo.mp4 in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -163,7 +207,15 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				26210DBED942D6A57DBD8D95 /* CareIcon.swift in Sources */,
+				998182DB1123C0EABD0FD122 /* CareSymbol.swift in Sources */,
+				33D17415063CFB77894E514D /* ContentView.swift in Sources */,
+				320E0756E972473C9E9C2F63 /* GridView.swift in Sources */,
+				908CD9877530BFC2FD6F14EE /* GuideView.swift in Sources */,
 				A3A2E2A6FD31AB3CF10EC950 /* LaundryGuideApp.swift in Sources */,
+				BCBEDBEBE0F3577759F620C3 /* LearnView.swift in Sources */,
+				9D797085F9A77F1504126622 /* QuizView.swift in Sources */,
+				AFDC57E5345FD5DBBDE03661 /* SymbolDetailView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -260,6 +312,7 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = LaundryGuide;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				MARKETING_VERSION = 1.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
@@ -272,6 +325,7 @@
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
 		};
@@ -341,6 +395,7 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = LaundryGuide;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				MARKETING_VERSION = 1.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
@@ -352,6 +407,7 @@
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_OPTIMIZATION_LEVEL = "-O";
 				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;
 		};

@@ -63,5 +63,12 @@ final class LaundryGuideUITests: XCTestCase {
         options.element(boundBy: 1).tap()
         pause(1.5)
         XCTAssertTrue(score.label.hasSuffix("/ 2"))
+
+        // 延伸閱讀：影片＋WebView（不檢查網頁內容，避免網路不穩讓測試不穩定）
+        app.tabBars.buttons["延伸閱讀"].tap()
+        XCTAssertTrue(app.staticTexts["App 操作示範"].waitForExistence(timeout: 5))
+        _ = app.webViews.staticTexts.firstMatch.waitForExistence(timeout: 25)  // 等網頁載入；逾時也不算失敗
+        pause(2.0)
+        snap("learn_web_video")
     }
 }
